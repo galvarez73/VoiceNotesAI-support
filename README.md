@@ -1,3 +1,61 @@
+# Important Notice – Voice Notes AI Retirement
+
+**December 13, 2026**
+
+Thank you for using Voice Notes AI.
+
+After careful consideration, I have decided to discontinue
+Voice Notes AI. The application has been withdrawn from the
+App Store and new subscriptions are no longer available.
+
+Effective January 13, 2027, the backend services supporting
+AI-powered summaries and task extraction are scheduled to
+be permanently discontinued.
+
+Your existing notes are stored locally on your device.
+Please export any important notes before the discontinuation
+date using the Share button within each note.
+
+Please ensure you have saved your important information
+before uninstalling the application.
+
+Thank you for your support and for being part of this journey.
+
+Gabriel Alvarez
+Developer of Voice Notes AI
+
+---
+
+# Wichtiger Hinweis – Einstellung von Voice Notes AI
+
+**13. Dezember 2026**
+
+Vielen Dank für die Nutzung von Voice Notes AI.
+
+Nach sorgfältiger Abwägung habe ich mich entschieden,
+Voice Notes AI einzustellen. Die Anwendung wurde aus dem
+App Store genommen. Neue Abonnements sind nicht mehr möglich.
+
+Zum 13. Januar 2027 ist die dauerhafte Abschaltung der
+Backend-Dienste für KI-gestützte Zusammenfassungen und
+die automatische Aufgabenerkennung vorgesehen.
+
+Ihre bestehenden Notizen sind lokal auf Ihrem Gerät
+gespeichert. Bitte exportieren Sie wichtige Notizen vor
+diesem Datum über die Teilen-Funktion der jeweiligen Notiz.
+
+Bitte stellen Sie sicher, dass Sie alle wichtigen
+Informationen gesichert haben, bevor Sie die Anwendung
+deinstallieren.
+
+Vielen Dank für Ihre Unterstützung und Ihr Vertrauen.
+
+Gabriel Alvarez
+Entwickler von Voice Notes AI
+
+---
+
+
 # Voice Notes AI — Support
 
 ## Contact
